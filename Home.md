@@ -1,6 +1,6 @@
 Welcome to the EcoHealthDis_Interactive wiki!
 This repository holds the code for the interactive Shiny apps created for Bio 370: Ecology of Health and Disease taught by Dr. Jesse Brunner in the School of Biological Sciences at Washington State University. They will (should?) be updated around once a year, most likely, right before (or during!) the fall semester. You are welcome to use them or adapt them to your classes. 
-For convenience here are links to the apps on Shinyapps.io
+For convenience here are links to the apps on Shinyapps.io .  The development of these course materials was partially supported by NSF-DEB grant 1754474.
 
 * [Exponential growth model](https://brunnerlab.shinyapps.io/ExponentialGrowth/) 
 * [Exponential vs. Logistic growth models](https://brunnerlab.shinyapps.io/LogisticGrowth/) 
